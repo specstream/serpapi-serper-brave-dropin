@@ -71,7 +71,7 @@ It reads `GET https://api.specstream.ai/v1/search-dialects` live: 56 search APIs
 * Live web search and page text inside Clay tables: [specstream.ai/integrations/clay](https://specstream.ai/integrations/clay)
 * Current offers: [specstream.ai/deals](https://specstream.ai/deals)
 * Every request ready to run in Postman: [SpecStream API collection](https://www.postman.com/specstream-9463290/specstream/collection/b1o0cmn/specstream-api)
-* Monthly plans: Starter $49, Growth $199, Scale $499 and Enterprise from $2,500, each fee paid back as API credit. Every new account starts with $2 of credit, no card: [specstream.ai/pricing](https://specstream.ai/pricing)
+* Monthly plans: Starter $49, Growth $199 and Scale $499, each fee paid back as API credit; Enterprise from $2,500 a month. Every new account starts with $2 of credit, no card: [specstream.ai/pricing](https://specstream.ai/pricing)
 
 ## License
 
